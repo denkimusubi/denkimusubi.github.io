@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://denkimusubi.github.io/sitemap.xml
